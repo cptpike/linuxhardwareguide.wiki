@@ -6,10 +6,7 @@ Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist ei
 Das automatisierte Hinzufügen zur Datenbank erfolgt mittels Ausführen eines speziellen Scan-Skripts (https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware).
 
 
-Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
-
-Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> bestimmen, welche Projekte unterstützt werden sollen (z.B. <a href="https://www.fsf.org/">FSF</a>, <a href="https://www.apache.org/foundation/">Apache Software Foundation</a>, etc.). Die Stimmen der Nutzer werden hierbei abhängig von Ihren Beiträgen an der Wissensdatenkank während des laufenden Quartals gewichtet.
-
+### Eintragen von Hardware
 
 Das Skript kann von GitHub bezogen werden, z.B. mittels
 
@@ -29,7 +26,10 @@ sudo apt-get install linux-hardware-guide
 
 Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, um die Linux-Kompatibilität der Komponenten zu bewerten und zu kommentieren.
 
+### Finanzierung des Projekts
+Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
 
+Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> bestimmen, welche Projekte unterstützt werden sollen (z.B. <a href="https://www.fsf.org/">FSF</a>, <a href="https://www.apache.org/foundation/">Apache Software Foundation</a>, etc.). Die Stimmen der Nutzer werden hierbei abhängig von Ihren Beiträgen an der Wissensdatenkank während des laufenden Quartals gewichtet.
 
 
 ***
