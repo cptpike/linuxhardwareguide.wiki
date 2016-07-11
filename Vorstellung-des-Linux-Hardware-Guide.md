@@ -1,13 +1,16 @@
 _Text vom 11.07.2016, Erstellt für ikhaya.ubuntuusers.de_
 
-### Titel: Vorstellung des Linux-Hardware-Guide
+## Titel: Vorstellung des Linux-Hardware-Guide
 
 Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist eine <a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a> Wissensdatebank, welche Informationen über die Linux-Kompatibilität von aktuellen und älteren Hardware-Komponenten zu Verfügung stellt. Er sammelt Konfigurations-Hilfen und ermöglicht den Kontakt zu anderen Linux-Nutzern identischer Hardware zum Wissensaustausch. Die Datenbank ist nicht auf bestimmte Linux-Distributionen beschränkt, sondern versucht stattdessen Daten zu allen Distributionen zu sammeln. Hardware-Information können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch eingetragen werden</a>. 
-Das automatisierte Hinzufügen zur Datenbank erfolgt mittels Ausführen eines speziellen Scan-Skripts (https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware).
 
+(ToDo: Architektur)
 
-### Eintragen von Hardware
+## Eintragen von Hardware
 
+(ToDo: Übertragenen Daten)
+
+### Einmalig eintragen
 Das Skript kann von GitHub bezogen werden, z.B. mittels
 
 >> wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware
@@ -15,6 +18,11 @@ Das Skript kann von GitHub bezogen werden, z.B. mittels
 und es dann einmalig die Hardware-Daten sammeln zu lassen:
 
 >> perl scan_hardware
+
+### Automatisches Eintragen
+
+Das automatisierte Hinzufügen zur Datenbank erfolgt mittels Ausführen eines speziellen Scan-Skripts (https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware).
+
 
 Die Hardware-Scan Software ist auch als Ubuntu-Paket erhältlich (https://launchpad.net/linux-hardware-guide), welches auch bei später neu angeschlossener Hardware automatisch die Datenbank befüllt:  
 1) Hierfür muss ein neues Repository dem Ubuntu-System hinzugefügt werden (Wie immer gilt generell: Zusätzliche Fremdquellen können das System gefährden.)
@@ -25,6 +33,9 @@ sudo apt-get update
 sudo apt-get install linux-hardware-guide
 
 Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, um die Linux-Kompatibilität der Komponenten zu bewerten und zu kommentieren.
+
+### Software-Entwicklung
+
 
 ### Finanzierung des Projekts
 Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
