@@ -2,6 +2,8 @@ _Text vom 11.07.2016, Erstellt für ikhaya.ubuntuusers.de_
 
 ## Titel: Vorstellung des Linux-Hardware-Guide
 
+(ToDo: Ziele)
+
 Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist eine <a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a> Wissensdatebank, welche Informationen über die Linux-Kompatibilität von aktuellen und älteren Hardware-Komponenten zu Verfügung stellt. Er sammelt Konfigurations-Hilfen und ermöglicht den Kontakt zu anderen Linux-Nutzern identischer Hardware zum Wissensaustausch. Die Datenbank ist nicht auf bestimmte Linux-Distributionen beschränkt, sondern versucht stattdessen Daten zu allen Distributionen zu sammeln. Hardware-Information können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch eingetragen werden</a>. 
 
 (ToDo: Architektur)
@@ -36,11 +38,26 @@ Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse k
 
 ### Software-Entwicklung
 
+Wie am Projekt beteiligen kann und welche Softwarepakte notwendig
 
 ### Finanzierung des Projekts
 Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
 
 Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> bestimmen, welche Projekte unterstützt werden sollen (z.B. <a href="https://www.fsf.org/">FSF</a>, <a href="https://www.apache.org/foundation/">Apache Software Foundation</a>, etc.). Die Stimmen der Nutzer werden hierbei abhängig von Ihren Beiträgen an der Wissensdatenkank während des laufenden Quartals gewichtet.
+
+    Wo kommen die Spendengelder her?
+
+    Wie werden diese verwendet?
+
+        Wer entscheidet über die Verwendung?
+
+        Wie bzw. durch welche Prozesse wird über die Verwendung entschieden?
+
+    Wer wird gefördert?
+
+    Wer kann sich für eine Förderung bewerben?
+
+    Wie kann man sich für eine Förderung bewerben?
 
 
 ***
