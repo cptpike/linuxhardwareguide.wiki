@@ -2,9 +2,16 @@ _Text vom 11.07.2016, Erstellt für ikhaya.ubuntuusers.de_
 
 ## Titel: Vorstellung des Linux-Hardware-Guide
 
-(ToDo: Ziele)
+Ziel des Linux-Hardware-Guide ist es, Linux-Nutzern oder Linux-interessierten eine Wissensdatenbank zur Linux-Kompatibilität von Hardware in möglichst komfortabler Weise bereitszustellen. Hierfür wird verschiedenste Hardware auf seine Kompatibilität hin untersucht und bewertet. Für jede einzelne dieser Hardware-Komponenten werden Testberichte und, falls nötig, Konfigurationshilfen erstellt als auch automatisiert Testdaten gesammelt. Zustäzlich ermöglicht die Seite es den Besitzern einzelner Hardware-Komponenten diese zu  können Konfigurationshilfe austauschen.
 
-Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist eine <a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a> Wissensdatebank, welche Informationen über die Linux-Kompatibilität von aktuellen und älteren Hardware-Komponenten zu Verfügung stellt. Er sammelt Konfigurations-Hilfen und ermöglicht den Kontakt zu anderen Linux-Nutzern identischer Hardware zum Wissensaustausch. Die Datenbank ist nicht auf bestimmte Linux-Distributionen beschränkt, sondern versucht stattdessen Daten zu allen Distributionen zu sammeln. Hardware-Information können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch eingetragen werden</a>. 
+Automatismen vs. manuell
+
+ diese auf seine Linux-Kompatibilität in Testberichten. Die Marktpreise und Preisentwicklungen der Hardware werden analysiert und helfen somit bei der Kaufentscheidung.  
+
+Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist eine Wissensdatebank, welche Informationen über die Linux-Kompatibilität von aktuellen und älteren Hardware-Komponenten zu Verfügung stellt. Er sammelt Konfigurations-Hilfen und ermöglicht den Kontakt zu anderen Linux-Nutzern identischer Hardware zum Wissensaustausch. Die Datenbank ist nicht auf bestimmte Linux-Distributionen beschränkt, sondern versucht stattdessen Daten zu allen Distributionen zu sammeln. Hardware-Information können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch eingetragen werden</a>. 
+
+<a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a>
+
 
 (ToDo: Architektur)
 
