@@ -2,11 +2,13 @@ _Text vom 11.07.2016, Erstellt für ikhaya.ubuntuusers.de_
 
 ## Titel: Vorstellung des Linux-Hardware-Guide
 
-Ziel des Linux-Hardware-Guide ist es, Linux-Nutzern oder Linux-interessierten eine Wissensdatenbank zur Linux-Kompatibilität von Hardware in möglichst komfortabler Weise bereitszustellen. Hierfür wird verschiedenste Hardware auf seine Kompatibilität hin untersucht und bewertet. Für jede einzelne dieser Hardware-Komponenten werden Testberichte und, falls nötig, Konfigurationshilfen erstellt als auch automatisiert Testdaten gesammelt. Zustäzlich ermöglicht die Seite es den Besitzern einzelner Hardware-Komponenten diese zu  können Konfigurationshilfe austauschen.
+Ziel des Linux-Hardware-Guide ist es, Linux-Nutzern oder Linux-interessierten eine Wissensdatenbank zur Linux-Kompatibilität von Hardware in möglichst komfortabler Weise bereitszustellen. Hierfür wird verschiedenste Hardware auf seine Kompatibilität hin untersucht und bewertet. Für jede einzelne dieser Hardware-Komponenten werden Testberichte und, falls nötig, Konfigurationsanleitungen erstellt. Zusätzlich werden dank Mithilfe der Linux-Nutzer mittels einer Scan-Software für alle Hardware-Komponenten automatisiert Testdaten gesammelt, um eine möglichst umfangreiche Datenbasis für die Analyse der Hardware-Kompatibilität zu erreichen. Der Linux-Hardware-Guide beschränkt sich hierbei nicht auf eine einzelne Distribution, sondern versucht stattdessen, soweit möglich, alle Distributionen zu unterstützen um somit so vielen Linux-Nutzern wie möglich helfen zu können. 
 
-Automatismen vs. manuell
+Auch den Erfahrungsaustausch unter Linux-Nutzern einander versucht der Linux-Hardware-Guide zu vereinfachen. Die Web-Seite ermöglicht es hierbei Linux-Nutzern zu finden, die exakt die selbe Hardware unter Linux einsetzen, um somit besonders erfolgversprechend bei der Konfiguration helfen zu können. 
+
 
  diese auf seine Linux-Kompatibilität in Testberichten. Die Marktpreise und Preisentwicklungen der Hardware werden analysiert und helfen somit bei der Kaufentscheidung.  
+
 
 Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist eine Wissensdatebank, welche Informationen über die Linux-Kompatibilität von aktuellen und älteren Hardware-Komponenten zu Verfügung stellt. Er sammelt Konfigurations-Hilfen und ermöglicht den Kontakt zu anderen Linux-Nutzern identischer Hardware zum Wissensaustausch. Die Datenbank ist nicht auf bestimmte Linux-Distributionen beschränkt, sondern versucht stattdessen Daten zu allen Distributionen zu sammeln. Hardware-Information können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch eingetragen werden</a>. 
 
@@ -16,6 +18,8 @@ Der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> ist ei
 (ToDo: Architektur)
 
 ## Eintragen von Hardware
+Automatismen vs. manuell
+
 
 (ToDo: Übertragenen Daten)
 
