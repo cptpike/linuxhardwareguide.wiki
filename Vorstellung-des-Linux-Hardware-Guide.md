@@ -8,17 +8,10 @@ Auch den Erfahrungsaustausch unter Linux-Nutzern einander versucht der Linux-Har
 
 Eingetragen werden können alle möglichen Arten von Hardware, die in irgendeiner Weise mit Linux betrieben werden können, oder auf denen Linux installiert werden kann (z.B. Router). So existieren bisher neben Einträgen zu Standard-Komponenten wie Mainboards und Laptops auch Konfigurationshilfen zu seltener eingesetzter Hardware wie Blutzucker-Messgeräten oder Wetter-Stationen. Hierbei ist es egal, ob die Hardware aktuell vertrieben wird oder bereits mehrere Jahre alt ist. Sämtliche Beiträge werden akzeptiert, da auch Einträge zu älterer Hardware noch für andere Linux-Nutzer von interesse sind. Da der Linux-Hardware-Guide auch bei Hardware-Käufen beratend zur Seite stehen soll indem er die richtigen, d.h. Linux-kompatible Komponente, herausfiltert und so bei Kaufentscheidungen hilft, ist die Hardware-Datenbank mit Angebots-Datenbanken verschiedensten Hardware-Anbieter gekoppelt. Somit kann immer aktuell die Verfügbarkeit, der Marktpreise und die Preisentwicklungen einer Hardware-Komponente gesehen werden. Dies bietet den Vorteil, dass diejenigen Komponenten herausgefiltert werden, die nicht oder momentan nicht mehr käuflich erhältlich sind. Somit erspart man sich die Frustration nach längerer Suche sich für eine Hardware-Komponente entschieden zu haben nur um dann festzustellen, dass sie nicht mehr verkauft wird. Diese Anbindung an Märkte wurde für verschiedene Länder implementiert (u.a. für Länder wie USA, UK, Frankreich, Spanien, Italien) und auch die Web-Seite bietet lokalisierte Versionen. Während die deutsche Version auf einem eigenen Server läuft (www.linux-hardware-guide.de) werden die anderen Sprachen auf einem separaten Server angeboten (www.linux-hardware-guide.com). 
 
-
-
-Die Datenbank ist nicht auf bestimmte Linux-Distributionen beschränkt, sondern versucht stattdessen Daten zu allen Distributionen zu sammeln. Hardware-Information können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch eingetragen werden</a>. 
-
-<a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a>
-
-
-(ToDo: Architektur)
-
 ## Eintragen von Hardware
-Automatismen vs. manuell
+Der Linux-Hardware-Guide lebt davon, dass die Nutzer Ihre Hardware in die Datenbank eintragen und deren Linux-Kompatibilität bewerten. Es hat sich gezeigt, dass dieser Schritt so einfach wie möglich gestaltet werden muss, um möglichst viele zum Mithelfen zu bewegen. Hardware-Einträge können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch erstellt werden</a>. Speziell bei vollständig von Linux-unterstützten System empfiehlt sich das automatisierte Eintragen ansonsten sollte die speziellen Konfigurationsschritten eingetragen werden, z.B. über das <a href="http://www.linux-hardware-guide.de/hardware-eintragen">dafür vorhandene Formular</a>.
+
+Auch ist ein Sammeln von Kompatibilitätsdaten in dem benötigten Umfang nur möglich, wenn dies automatisiert stattfinden. Daher ist ein Open-Source Skript erstellt worden, welches den Scan der Hardware und das Hochladen der Daten zum Linux-Hardware-Guide übernimmt.
 
 
 (ToDo: Übertragenen Daten)
@@ -31,6 +24,11 @@ Das Skript kann von GitHub bezogen werden, z.B. mittels
 und es dann einmalig die Hardware-Daten sammeln zu lassen:
 
 >> perl scan_hardware
+
+
+ Die Hardware-Komponenten müssen dann nur noch von einem der Helfer gesichtet, z.T. noch leicht angepasst und freigegeben werden
+
+Automatismen vs. manuell
 
 ### Automatisches Eintragen
 
@@ -49,7 +47,17 @@ Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse k
 
 ### Software-Entwicklung
 
+PHP/Wordpress
 Wie am Projekt beteiligen kann und welche Softwarepakte notwendig
+
+Lokalisierung
+
+Architektur?
+<a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a>
+
+
+(ToDo: Architektur)
+
 
 ### Finanzierung des Projekts
 Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
