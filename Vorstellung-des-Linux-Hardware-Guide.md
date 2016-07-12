@@ -69,7 +69,3 @@ Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guid
     Wer kann sich für eine Förderung bewerben?
 
     Wie kann man sich für eine Förderung bewerben?
-
-
-***
-Unter <a href="http://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a>
