@@ -11,7 +11,11 @@ Eingetragen werden können alle möglichen Arten von Hardware, die in irgendeine
 ## Eintragen von Hardware
 Der Linux-Hardware-Guide lebt davon, dass die Nutzer Ihre Hardware in die Datenbank eintragen und deren Linux-Kompatibilität bewerten. Es hat sich gezeigt, dass dieser Schritt so einfach wie möglich gestaltet werden muss, um möglichst viele zum Mithelfen zu bewegen. Hardware-Einträge können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch erstellt werden</a>. Speziell bei vollständig von Linux-unterstützten System empfiehlt sich das automatisierte Eintragen ansonsten sollte die speziellen Konfigurationsschritten eingetragen werden, z.B. über das <a href="http://www.linux-hardware-guide.de/hardware-eintragen">dafür vorhandene Formular</a>.
 
-Auch ist ein Sammeln von Kompatibilitätsdaten in dem benötigten Umfang nur möglich, wenn dies automatisiert stattfinden. Daher ist ein Open-Source Skript erstellt worden, welches den Scan der Hardware und das Hochladen der Daten zum Linux-Hardware-Guide übernimmt.
+Auch ist ein Sammeln von Kompatibilitätsdaten in dem benötigten Umfang nur möglich, wenn dies automatisiert stattfinden. Daher ist ein Open-Source Skript erstellt worden (https://github.com/paralib5/lhg_scanner), welches den Scan der Hardware und das Hochladen der Daten zum Linux-Hardware-Guide übernimmt. Es werden hierbei vom Skript eine Reihe von Systeminformationen ausgelesen 
+* 'lspci' zur Erkennung von Mainboard und PCI-Komponenten und der zugehörigen Treiber, 
+* 'lsusb' zur Erkennung von USB-Komponenten, 
+* 'Xorg.log' u.a. zur Erkennung der Grafiktreiber-Unterstützung
+* 'dmesg' zur Erkennung einer Vielzahl von Hardware-Unterstützung
 
 
 (ToDo: Übertragenen Daten)
