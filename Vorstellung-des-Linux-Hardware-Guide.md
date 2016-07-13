@@ -36,8 +36,6 @@ und es dann die Hardware-Daten sammeln und übertragen zu lassen:
 
 Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
 
-### Hardware-Profile erstellen
-
 ### Kontinuierliches Eintragen 
 Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch als .deb Paket installiert werden
 
@@ -53,7 +51,10 @@ sudo apt-get install linux-hardware-guide
 
 Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, um die Linux-Kompatibilität der Komponenten zu bewerten und zu kommentieren.
 
-### Software-Entwicklung
+### Hardware-Profile erstellen
+
+
+## Software-Entwicklung
 
 PHP/Wordpress
 Wie am Projekt beteiligen kann und welche Softwarepakte notwendig
@@ -67,7 +68,7 @@ Architektur?
 (ToDo: Architektur)
 
 
-### Finanzierung des Projekts
+## Finanzierung des Projekts
 Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
 
 Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> bestimmen, welche Projekte unterstützt werden sollen (z.B. <a href="https://www.fsf.org/">FSF</a>, <a href="https://www.apache.org/foundation/">Apache Software Foundation</a>, etc.). Die Stimmen der Nutzer werden hierbei abhängig von Ihren Beiträgen an der Wissensdatenkank während des laufenden Quartals gewichtet.
@@ -76,9 +77,9 @@ Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guid
 
     Wie werden diese verwendet?
 
-        Wer entscheidet über die Verwendung?
+    Wer entscheidet über die Verwendung?
 
-        Wie bzw. durch welche Prozesse wird über die Verwendung entschieden?
+    Wie bzw. durch welche Prozesse wird über die Verwendung entschieden?
 
     Wer wird gefördert?
 
