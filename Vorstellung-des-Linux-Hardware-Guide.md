@@ -23,23 +23,23 @@ anschließend anonymisiert (d.h. es werden MAC-Adressen und IP-Adressen aus den 
 
 ![Hochgeladener Hardware-Scans](http://www.linux-hardware-guide.com/wp-uploads/2016/07/LHG-Hardware-Scan-de.png)
 
+Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem einem registierten Mitglied des Linux-Hardware-Guide gesichtet, z.T. noch leicht angepasst und freigegeben.
+
 ### Einmalig eintragen
-Das Skript kann von GitHub bezogen werden, z.B. mittels
+Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von GitHub herunterladen, z.B. mittels
 
->> wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware
+'wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware'
 
-und es dann einmalig die Hardware-Daten sammeln zu lassen:
+und es dann die Hardware-Daten sammeln und übertragen zu lassen:
 
->> perl scan_hardware
+'perl scan_hardware'
+
+Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
 
 
- Die Hardware-Komponenten müssen dann nur noch von einem der Helfer gesichtet, z.T. noch leicht angepasst und freigegeben werden
+### Kontinuierliches Eintragen 
+Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch als .deb Paket installiert werden
 
-Automatismen vs. manuell
-
-### Automatisches Eintragen
-
-Das automatisierte Hinzufügen zur Datenbank erfolgt mittels Ausführen eines speziellen Scan-Skripts (https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware).
 
 
 Die Hardware-Scan Software ist auch als Ubuntu-Paket erhältlich (https://launchpad.net/linux-hardware-guide), welches auch bei später neu angeschlossener Hardware automatisch die Datenbank befüllt:  
