@@ -16,9 +16,11 @@ Auch ist ein Sammeln von Kompatibilitätsdaten in dem benötigten Umfang nur mö
 * 'lsusb' zur Erkennung von USB-Komponenten, 
 * 'Xorg.log' u.a. zur Erkennung der Grafiktreiber-Unterstützung
 * 'dmesg' zur Erkennung einer Vielzahl von Hardware-Unterstützung
+* '/proc/cpuinfo' zur Identifizierung des eingesetzten CPU
+* etc.
 
+anschließend anonymisiert (d.h. es werden MAC-Adressen und IP-Adressen aus den Log-Dateien entfernt) und dann an den Linux-Hardware-Guide übertragen. Dort werden die Daten automatisch ausgelesen und es wird versucht diejenigen Hardware-Komponenten zu erkennen, die bereits in der Datenbank existieren. Über eine Web-Seite können die erkannten und nicht erkannten Hardware-Komponten bewertet und kommentiert werden.
 
-(ToDo: Übertragenen Daten)
 
 ### Einmalig eintragen
 Das Skript kann von GitHub bezogen werden, z.B. mittels
