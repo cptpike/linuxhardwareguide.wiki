@@ -25,7 +25,7 @@ anschließend anonymisiert (d.h. es werden MAC-Adressen und IP-Adressen aus den 
 
 Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem einem registierten Mitglied des Linux-Hardware-Guide gesichtet, z.T. noch leicht angepasst und freigegeben.
 
-### Einmalig eintragen
+### Hardware einmalig eintragen
 Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von GitHub herunterladen, z.B. mittels
 
 `wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware`
@@ -36,6 +36,7 @@ und es dann die Hardware-Daten sammeln und übertragen zu lassen:
 
 Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
 
+### Hardware-Profile erstellen
 
 ### Kontinuierliches Eintragen 
 Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch als .deb Paket installiert werden
