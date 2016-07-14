@@ -26,7 +26,7 @@ anschließend anonymisiert (d.h. es werden MAC-Adressen und IP-Adressen aus den 
 Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem einem registierten Mitglied des Linux-Hardware-Guide gesichtet, z.T. noch leicht angepasst und freigegeben.
 
 ### Hardware einmalig eintragen
-Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von GitHub herunterladen, z.B. mittels
+Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von GitHub herunterladen, z.B. mittels des Konsolen-Programms wget 
 
 `wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware`
 
@@ -36,14 +36,22 @@ und es dann die Hardware-Daten sammeln und übertragen zu lassen:
 
 Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
 
+Das Skript selber hat als einzige Abhängigkeit die libwww-perl Bibliothek, die, falls nicht unter Ubuntu installiert, mittels 
+
+`sudo apt-get install libwww-perl`
+
+nachinstalliert werden kann.
+
 ### Kontinuierliches Eintragen 
 Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch mittels eines Software-Pakets als Hintergrund-Service installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das System angeschlossen werden. Dieses Paket wird unter Launchpad bereitgestellt: https://launchpad.net/linux-hardware-guide
 
 Um die Software mittels Paketmanager installieren zu können, muss das zugehörige Repository dem Ubuntu-System hinzugefügt werden (wie immer gilt: Zusätzliche Fremdquellen können das System gefährden)
-`sudo add-apt-repository ppa:linux-hardware-guide/ppa
-sudo apt-get update`
+
+`sudo add-apt-repository ppa:linux-hardware-guide/ppa`
+`sudo apt-get update`
 
 2) Die Installation des Pakets erfolgt daraufhin mittels:
+
 `sudo apt-get install linux-hardware-guide`
 
 Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, welches in der Dash auffindbar ist. Dort kann dann auch die Linux-Kompatibilität der Komponenten bewerten und kommentiert werden.
@@ -51,19 +59,25 @@ Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse k
 ### Hardware-Profile erstellen
 Beim Linux-Hardware-Guide sollen Linux-Nutzer Hilfe von anderen Besitzern der identischen Hardware finden können. Somit kann unter Umständen eine viel einfachere Konfigurationshilfe bereitgestellt werden. Zu diesem Zweck kann jeder Nutzer ein Hardware-Profil erstellen, in dem er alle Komponenten registriert, die er selbst besitzt und/oder zu denen er Hilfe geben möchte oder einfach nur die Diskussionen der anderen Nutzer mitverfolgen möchte.
 
+Die eingetragenen Hardware-Komponenten lassen sich daraufhin über den Menü-Eintrag "
+Mein Hardware-Profil" jederzeit bearbeiten.
+
+![Bearbeitung des Hardware-Profils](http://www.linux-hardware-guide.de/wp-uploads/2016/07/LHG-Hardware-Profile.png)
 
 ## Software-Entwicklung
 
-PHP/Wordpress
-Wie am Projekt beteiligen kann und welche Softwarepakte notwendig
+Ohne zu sehr auf die Details der im Hintergrund arbeitenden Server einzugehen, sei zumindest folgendes über die zum Einsatz kommende Software erzählt:
 
-Lokalisierung
+Als Content Management System wird beim Linux-Hardware-Guide auf Wordpress gesetzt. Ein Großteil der Logik für die Visualisierung der gesammelten Daten wird mittels selbst erstellter oder adaptierter Wordpress Plugins erreicht. Diese Software des Linux-Hardware-Guide wird auf GitHub als Open Source entwickelt (https://github.com/cptpike/linuxhardwareguide). Dort ist jeder eingeladen, an der Entwicklung des Linux-Hardware-Guide mitzuhelfen. Hierbei gibt es eine Vielzahl an Möglichkeiten:
+* _Hardware eintragen_: Die einfachste Möglichkeit beim Linux-Hardware-Guide beizutragen, ist das hochladen seiner Hardware in die Datenbank (s.o.). Außerdem hilft es natürlich, zur Hardware Kommentare zu hinterlassen, deren Linux-Kompatibilität zu bewerten, anderen Nutzern in den Foren hilfreich zur Seite zu stehen, oder einfach nur Fehler in den Texten zu melden oder gar im CMS direkt zu korrigieren.    
 
-Architektur?
-<a href="https://github.com/cptpike/linuxhardwareguide">Open Source</a>
+* _Lokalisierung_: Der Linux-Hardware-Guide ist in verschiedensten Sprachen übersetzt worden. Nur zum Teil konnte hierbei auf Muttersprachler zurückgegriffen werden, so dass viele Teile der Software eine unvollständige oder sogar fehlerhafte Übersetzung haben. Desweiteren werden ein Großteil der Artikelbeschreibungen nur auf Englisch eingereicht und müssen dann von Helfern in die andere Sprachen mittels des CMS übersetzt werden.  
 
+* _Design_: Wir sind für jeder Unterstützung oder jeden Ratschläge bei der Verbesserung des Web-Seiten Designs dankbar. Wer interesse daran hat, mittels CSS die Gestaltung der Seiten zu verbessern, wird herzlich Willkommen geheißen. Außerdem besteht der Wunsch für die Version 1.2 des Linux-Hardware-Guide ein "Responsive Design" einzuführen, um auf die separate Web-Seite für Mobilgeräte (siehe http://m.linux-hardware-guide.de) verzichten zu können. Hier bräuchten wir dringend Unterstützung.  
 
-(ToDo: Architektur)
+* _Software-Entwicklung_: Aufgrund des Einsatzes von PHP und Wordpress ist die Einstiegshürde für die Software-Entwicklung wahrscheinlich niedriger, als bei manchen anderen Projekten. Trotzdem wird man am Anfang mit Sicherheit Hilfe benötigen. Aus diesem Grund wurde eine Mailingliste unter https://sourceforge.net/p/linuxhardwareguide/discussion/general/ eingerichtet, um Ideen austauschen zu können und Hilfe zu finden. 
+
+Wer einen Gihub Account besitzt kann Ideen für Verbesserungen, Fehlermeldungen etc. auch in unserem "Issue Tracker" (https://github.com/cptpike/linuxhardwareguide/issues) eintragen.
 
 
 ## Finanzierung des Projekts
