@@ -37,9 +37,7 @@ und es dann die Hardware-Daten sammeln und übertragen zu lassen:
 Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
 
 ### Kontinuierliches Eintragen 
-Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch als .deb Paket installiert werden
-
-
+Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch mittels eines Software-Pakets als Hintergrund-Service installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das System angeschlossen werden.
 
 Die Hardware-Scan Software ist auch als Ubuntu-Paket erhältlich (https://launchpad.net/linux-hardware-guide), welches auch bei später neu angeschlossener Hardware automatisch die Datenbank befüllt:  
 1) Hierfür muss ein neues Repository dem Ubuntu-System hinzugefügt werden (Wie immer gilt generell: Zusätzliche Fremdquellen können das System gefährden.)
