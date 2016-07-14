@@ -77,10 +77,12 @@ Als Content Management System wird beim Linux-Hardware-Guide auf Wordpress geset
 
 * _Software-Entwicklung_: Aufgrund des Einsatzes von PHP und Wordpress ist die Einstiegshürde für die Software-Entwicklung wahrscheinlich niedriger, als bei manchen anderen Projekten. Trotzdem wird man am Anfang mit Sicherheit Hilfe benötigen. Aus diesem Grund wurde eine Mailingliste unter https://sourceforge.net/p/linuxhardwareguide/discussion/general/ eingerichtet, um Ideen austauschen zu können und Hilfe zu finden. 
 
-Wer einen Gihub Account besitzt kann Ideen für Verbesserungen, Fehlermeldungen etc. auch in unserem "Issue Tracker" (https://github.com/cptpike/linuxhardwareguide/issues) eintragen.
+Wer einen Gihub Account besitzt, kann Ideen für Verbesserungen, Fehlermeldungen etc. auch in unserem "Issue Tracker" (https://github.com/cptpike/linuxhardwareguide/issues) eintragen.
 
 
 ## Finanzierung des Projekts
+Beim Linux-Hardware-Guide war es von Anfang an 
+
 Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
 
 Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> bestimmen, welche Projekte unterstützt werden sollen (z.B. <a href="https://www.fsf.org/">FSF</a>, <a href="https://www.apache.org/foundation/">Apache Software Foundation</a>, etc.). Die Stimmen der Nutzer werden hierbei abhängig von Ihren Beiträgen an der Wissensdatenkank während des laufenden Quartals gewichtet.
