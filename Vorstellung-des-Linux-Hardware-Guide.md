@@ -76,9 +76,9 @@ Als Content Management System wird beim Linux-Hardware-Guide auf Wordpress geset
 
 * _Design_: Wir sind für jeder Unterstützung oder jeden Ratschläge bei der Verbesserung des Web-Seiten Designs dankbar. Wer interesse daran hat, mittels CSS die Gestaltung der Seiten zu verbessern, wird herzlich Willkommen geheißen. Außerdem besteht der Wunsch für die Version 1.2 des Linux-Hardware-Guide ein "Responsive Design" einzuführen, um auf die separate Web-Seite für Mobilgeräte (siehe http://m.linux-hardware-guide.de) verzichten zu können. Hier bräuchten wir dringend Unterstützung.  
 
-* _Software-Entwicklung_: Aufgrund des Einsatzes von PHP und Wordpress ist die Einstiegshürde für die Software-Entwicklung wahrscheinlich niedriger, als bei manchen anderen Projekten. Trotzdem wird man am Anfang mit Sicherheit Hilfe benötigen. Aus diesem Grund wurde eine Mailingliste unter https://sourceforge.net/p/linuxhardwareguide/discussion/general/ eingerichtet, um Ideen austauschen zu können und Hilfe zu finden. 
+* _Software-Entwicklung_: Aufgrund des Einsatzes von PHP und Wordpress ist die Einstiegshürde für die Software-Entwicklung wahrscheinlich niedriger, als bei manchen anderen Projekten. Trotzdem wird man am Anfang mit Sicherheit Hilfe benötigen. Aus diesem Grund wurde eine Mailingliste unter https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist eingerichtet, um Ideen austauschen zu können und Hilfe zu finden. 
 
-Wer einen Gihub Account besitzt, kann Ideen für Verbesserungen, Fehlermeldungen etc. auch in unserem "Issue Tracker" (https://github.com/cptpike/linuxhardwareguide/issues) eintragen.
+Wer einen Gihub-Account besitzt, kann Ideen für Verbesserungen, Fehlermeldungen etc. auch in unserem "Issue Tracker" (https://github.com/cptpike/linuxhardwareguide/issues) eintragen.
 
 
 ## Finanzierung des Projekts
