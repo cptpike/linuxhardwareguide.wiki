@@ -37,19 +37,19 @@ und es dann die Hardware-Daten sammeln und übertragen zu lassen:
 Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
 
 ### Kontinuierliches Eintragen 
-Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch mittels eines Software-Pakets als Hintergrund-Service installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das System angeschlossen werden.
+Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch mittels eines Software-Pakets als Hintergrund-Service installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das System angeschlossen werden. Dieses Paket wird unter Launchpad bereitgestellt: https://launchpad.net/linux-hardware-guide
 
-Die Hardware-Scan Software ist auch als Ubuntu-Paket erhältlich (https://launchpad.net/linux-hardware-guide), welches auch bei später neu angeschlossener Hardware automatisch die Datenbank befüllt:  
-1) Hierfür muss ein neues Repository dem Ubuntu-System hinzugefügt werden (Wie immer gilt generell: Zusätzliche Fremdquellen können das System gefährden.)
-sudo add-apt-repository ppa:linux-hardware-guide/ppa
-sudo apt-get update
+Um die Software mittels Paketmanager installieren zu können, muss das zugehörige Repository dem Ubuntu-System hinzugefügt werden (wie immer gilt: Zusätzliche Fremdquellen können das System gefährden)
+`sudo add-apt-repository ppa:linux-hardware-guide/ppa
+sudo apt-get update`
 
-2) Die Installation des Pakets erfolgt mittels:
-sudo apt-get install linux-hardware-guide
+2) Die Installation des Pakets erfolgt daraufhin mittels:
+`sudo apt-get install linux-hardware-guide`
 
-Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, um die Linux-Kompatibilität der Komponenten zu bewerten und zu kommentieren.
+Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, welches in der Dash auffindbar ist. Dort kann dann auch die Linux-Kompatibilität der Komponenten bewerten und kommentiert werden.
 
 ### Hardware-Profile erstellen
+Beim Linux-Hardware-Guide sollen Linux-Nutzer Hilfe von anderen Besitzern der identischen Hardware finden können. Somit kann unter Umständen eine viel einfachere Konfigurationshilfe bereitgestellt werden. Zu diesem Zweck kann jeder Nutzer ein Hardware-Profil erstellen, in dem er alle Komponenten registriert, die er selbst besitzt und/oder zu denen er Hilfe geben möchte oder einfach nur die Diskussionen der anderen Nutzer mitverfolgen möchte.
 
 
 ## Software-Entwicklung
