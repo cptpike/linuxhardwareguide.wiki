@@ -48,6 +48,7 @@ Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software 
 Um die Software mittels Paketmanager installieren zu können, muss das zugehörige Repository dem Ubuntu-System hinzugefügt werden (wie immer gilt: Zusätzliche Fremdquellen können das System gefährden)
 
 `sudo add-apt-repository ppa:linux-hardware-guide/ppa`
+
 `sudo apt-get update`
 
 2) Die Installation des Pakets erfolgt daraufhin mittels:
