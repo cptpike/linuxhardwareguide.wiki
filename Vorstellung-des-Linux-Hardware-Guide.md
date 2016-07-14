@@ -64,10 +64,10 @@ Mein Hardware-Profil" jederzeit bearbeiten.
 
 ![Bearbeitung des Hardware-Profils](http://www.linux-hardware-guide.de/wp-uploads/2016/07/LHG-Hardware-Profile.png)
 
-## Software-Entwicklung
+## Mitgestaltung und Software-Entwicklung
 
-Ohne zu sehr auf die Details der im Hintergrund arbeitenden Server einzugehen, sei zumindest folgendes über die zum Einsatz kommende Software erzählt:
-
+Ohne zu sehr auf die Details der im Hintergrund arbeitenden Server (genutzt wird Ubuntu, Apache, NGINX, MySQL) einzugehen, sei zumindest folgendes über die zum Einsatz kommende Software erzählt:
+ 
 Als Content Management System wird beim Linux-Hardware-Guide auf Wordpress gesetzt. Ein Großteil der Logik für die Visualisierung der gesammelten Daten wird mittels selbst erstellter oder adaptierter Wordpress Plugins erreicht. Diese Software des Linux-Hardware-Guide wird auf GitHub als Open Source entwickelt (https://github.com/cptpike/linuxhardwareguide). Dort ist jeder eingeladen, an der Entwicklung des Linux-Hardware-Guide mitzuhelfen. Hierbei gibt es eine Vielzahl an Möglichkeiten:
 * _Hardware eintragen_: Die einfachste Möglichkeit beim Linux-Hardware-Guide beizutragen, ist das hochladen seiner Hardware in die Datenbank (s.o.). Außerdem hilft es natürlich, zur Hardware Kommentare zu hinterlassen, deren Linux-Kompatibilität zu bewerten, anderen Nutzern in den Foren hilfreich zur Seite zu stehen, oder einfach nur Fehler in den Texten zu melden oder gar im CMS direkt zu korrigieren.    
 
