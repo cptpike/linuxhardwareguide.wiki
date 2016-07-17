@@ -84,24 +84,12 @@ Wer einen Gihub-Account besitzt, kann Ideen für Verbesserungen, Fehlermeldungen
 ## Finanzierung des Projekts
 Beim Linux-Hardware-Guide bestand von Anfang an die Absicht, eine sich selbst finanzierende Hardware-Datenbank zu erschaffen. Zu viele Linux Hardware-Datenbanken waren bereits entstanden und wieder verschwunden, da Pflege und Entwicklung eines derartigen Angebots viele Ressourcen benötigt, sowohl personell als auch finanziell. Selbst diejenigen Datenbanken, die von RedHat, SuSe oder Ubuntu initiiert wurden sind mittlerweile entweder eingestellt oder eingeschlafen. Durch die Finanzierung sollte gewährleistet werden, dass der Dienst sich selbst trägt (d.h. Server-Kosten gedeckt werden können) als auch dringende Dienstleistungen eingekauft werden können (z.B. Beauftragung von Übersetzungbüros). Außerdem mussten wir lernen, das viele Hardware-Hersteller nur geringes Interesse am Linux-Markt haben und Kosten für das Bereitstellen von Test-Hardware vom Linux-Hardware-Guide getragen werden müssen.  
 
-Die Finanzierung des Linux-Hardware-Guide funktioniert hauptsächlich über die Zusammenarbeit mit verschiedensten Hardware-Anbietern, wobei Amazon aufgrund seiner internationalen Ausrichtung und der großen Produktpalette mit der am häufigsten vertretene Anbeiter ist. Es gibt allerdings auch eine Reiher anderer Hardware-Anbieter neben Amazon. Bei den Hardwarekäufen, die über den Linux-Hardware-Guide vermittelt werden, gibt es eine finanzielle Beteiligung. Durch diese können die Anfallenden Kosten gedeckt werden. Andererseits erhalten wir dadurch den Zugriff auf die Produkt-Datenbanken der Hersteller, die wir dafür nutzen, nur die im jeweiligen Land tatsächlich erhältliche Hardware herauszufiltern.      
+Die Finanzierung des Linux-Hardware-Guide funktioniert hauptsächlich über die Zusammenarbeit mit verschiedensten Hardware-Distributoren, wobei Amazon aufgrund seiner internationalen Ausrichtung und der großen Produktpalette mit der am häufigsten vertretene Anbeiter ist. Es gibt allerdings auch eine Reihe anderer Hardware-Anbieter neben Amazon. 
+Andere Einnahme-Quellen wie Spenden oder Werbebanner spielen eine eher untergeordnete Rolle. 
 
-Andere Einnahme-Arten wie Spenden und Werbebanner spielen eine eher untergeordnete Rolle.
- 
-Beginnend mit dem ersten Juli ermöglicht der <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> die Verteilung von Spenden an Linux- & FOSS-Projekte. Zum Ende des laufenden Quartals 2016 werden die durch vermittelte Hardware-Verkäufe erwirtschaftetn Gewinne des Linux-Hardware-Guide an diese Projekte ausgeschüttet. 
+Bei den Hardwarekäufen, die über den Linux-Hardware-Guide vermittelt werden, gibt es eine finanzielle Beteiligung. Durch diese können die Anfallenden Kosten gedeckt werden. Andererseits erhalten wir dadurch den Zugriff auf die Produkt-Datenbanken der Hersteller, die wir dafür nutzen, nur die im jeweiligen Land tatsächlich erhältliche Hardware herauszufiltern.      
 
-Alle Nutzer des <a href="http://www.linux-hardware-guide.de">Linux-Hardware-Guide</a> bestimmen, welche Projekte unterstützt werden sollen (z.B. <a href="https://www.fsf.org/">FSF</a>, <a href="https://www.apache.org/foundation/">Apache Software Foundation</a>, etc.). Die Stimmen der Nutzer werden hierbei abhängig von Ihren Beiträgen an der Wissensdatenkank während des laufenden Quartals gewichtet.
+Beginnend mit dem ersten Juli ermöglicht der Linux-Hardware-Guide die Verteilung seiner Gewinne als Spende an Linux- & FOSS-Projekte, d.h. sämtliche Einnahmen, die wir über unsere Partnerprogramme mit Hardware-Distributoren eingenommen haben, nach Bezahlung unserer Server-Kosten. Alle Nutzer des Linux-Hardware-Guide bestimmen, welche Projekte hierbei finanziell unterstützt werden sollen. Jeder Nutzer kann seine Stimme einem Projekt geben und wird somit zu einem "Sponsor" dieses Projektes. Abhängig davon, wie aktiv der Sponsor sich am Linux-Hardware-Guide beteiligt, sammelt er automatisch Karma-Punkte. Die Summe der im Quartal gesammelten Karma-Punkte legen fest, über welchen Anteil der Spenden-Summe der jeweilige Sponsor verfügen kann. Dies bedeutet, dass je aktiver ein Nutzer an der Seite mitarbeitet, desto größer letztendlich die Spendensumme an sein bevorzugtes Linux-/FOSS-Projekt am Ende des Quartals wird.  
 
-    Wo kommen die Spendengelder her?
+Bisher stehen z.B. FSF, Apache Software Foundation, Linux Mint, etc. als unterstützbare Projekte zur Auswahl. Es können aber jederzeit auch weitere Spenden-Empfänger vorgeschlagen werden, wenn diese sich für die Förderung oder Weiterentwicklung von Linux einsetzen; am einfachsten, indem man über die <a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">Mailinglsite</a> das Linux-Hardware-Guide Team kontaktiert.
 
-    Wie werden diese verwendet?
-
-    Wer entscheidet über die Verwendung?
-
-    Wie bzw. durch welche Prozesse wird über die Verwendung entschieden?
-
-    Wer wird gefördert?
-
-    Wer kann sich für eine Förderung bewerben?
-
-    Wie kann man sich für eine Förderung bewerben?
