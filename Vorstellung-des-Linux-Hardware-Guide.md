@@ -9,32 +9,34 @@ Zusätzlich möchte der Linux-Hardware-Guide den Erfahrungsaustausch vereinfache
 Es können alle möglichen Arten von Hardware in die Datenbank eingetragen werden, soweit sie in irgendeiner Weise mit Linux betrieben werden können oder auf ihnen Linux installiert werden kann (z.B. Linux als Router-Firmware). So existieren bisher neben Einträgen zu Standard-Komponenten wie Mainboards und Laptops auch Konfigurationshilfen zu seltener eingesetzter Hardware wie Blutzucker-Messgeräten oder Wetter-Stationen. Hierbei ist es egal, ob die Hardware aktuell vertrieben wird oder bereits mehrere Jahre alt ist. Da auch Einträge zu älterer Hardware noch für einige Linux-Nutzer von Interesse sein können, werden auch diese von den Administratoren der Seite veröffentlicht. Damit der Linux-Hardware-Guide zusätzlich bei Hardware-Käufen beratend zur Seite stehen kann, können die Hardware-Übersichten auf Linux-kompatible und käuflich erwebliche Komponenten gefiltert werden. Hierfür ist die Hardware-Datenbank des Linux-Hardware-Guide mit Angebots-Datenbanken verschiedensten Hardware-Anbieter gekoppelt. Somit kann immer aktuell die Verfügbarkeit, der Marktpreise und die Preisentwicklungen einer Hardware-Komponente gesehen werden. Dies bietet den Vorteil, dass bei einer Suche nach Hardware diejenigen Komponenten herausgefiltert werden können, die nicht mehr vertrieben werden. Diese Anbindung an Märkte wurde für verschiedene Länder implementiert (neben Deutschland u.a. für Märkte wie USA, UK, Frankreich, Spanien, Italien). Die deutsche Version des Linux-Hardware-Guide läuft hierbei unter der Adresse www.linux-hardware-guide.de, während die anderen Sprachen und Märkte über www.linux-hardware-guide.com erreicht werden können. 
 
 ## Eintragen von Hardware
-Der Linux-Hardware-Guide lebt davon, dass die Nutzer Ihre Hardware in die Datenbank eintragen und deren Linux-Kompatibilität bewerten. Es hat sich gezeigt, dass dieser Schritt so einfach wie möglich gestaltet werden muss, um möglichst viele zum Mithelfen zu bewegen. Hardware-Einträge können <a href="http://www.linux-hardware-guide.de/hardware-eintragen">automatisiert oder händisch erstellt werden</a>. Speziell bei vollständig von Linux-unterstützten System empfiehlt sich das automatisierte Eintragen ansonsten sollte die speziellen Konfigurationsschritten eingetragen werden, z.B. über das <a href="http://www.linux-hardware-guide.de/hardware-eintragen">dafür vorhandene Formular</a>.
-
-Auch ist ein Sammeln von Kompatibilitätsdaten in dem benötigten Umfang nur möglich, wenn dies automatisiert stattfinden. Daher ist ein Open-Source Skript erstellt worden (https://github.com/paralib5/lhg_scanner), welches den Scan der Hardware und das Hochladen der Daten zum Linux-Hardware-Guide übernimmt. Es werden hierbei vom Skript eine Reihe von Systeminformationen ausgelesen 
+Der Linux-Hardware-Guide lebt davon, dass Linux-Nutzer Ihre Hardware in die Datenbank eintragen und deren Linux-Kompatibilität bewerten. Es hat sich gezeigt, dass dieser Schritt so einfach wie möglich gestaltet werden muss, um möglichst viele zum Mithelfen zu bewegen. Von daher wurde ein größtenteils automatisiertes Eintragen der Hardware-Informationen ermöglicht, denn ein ein Sammeln von Kompatibilitätsdaten in dem benötigten Umfang ist nur möglich, wenn dies größtenteils automatisiert stattfindet. Daher ist ein Open-Source Skript erstellt worden (https://github.com/paralib5/lhg_scanner), welches den Scan der Hardware und das Hochladen der Daten zum Linux-Hardware-Guide übernimmt. Es werden hierbei vom Skript eine Reihe von Systeminformationen ausgelesen 
 * 'lspci' zur Erkennung von Mainboard und PCI-Komponenten und der zugehörigen Treiber, 
 * 'lsusb' zur Erkennung von USB-Komponenten, 
-* 'Xorg.log' u.a. zur Erkennung der Grafiktreiber-Unterstützung
-* 'dmesg' zur Erkennung einer Vielzahl von Hardware-Unterstützung
+* 'Xorg.log' u.a. zur Erkennung der Grafikkarten-Unterstützung
+* 'dmesg' zur Erkennung einer Vielzahl von Hardware-Komponenten und Treibern (z.B. Festplatten, Webcam)
 * '/proc/cpuinfo' zur Identifizierung des eingesetzten CPU
 * etc.
 
-anschließend anonymisiert (d.h. es werden MAC-Adressen und IP-Adressen aus den Log-Dateien entfernt) und dann an den Linux-Hardware-Guide übertragen. Dort werden die Daten automatisch ausgelesen und es wird versucht diejenigen Hardware-Komponenten zu erkennen, die bereits in der Datenbank existieren. Über eine Web-Seite können die erkannten und nicht erkannten Hardware-Komponten bewertet und kommentiert werden.
+Anschließend werden diese Systeminformationen anonymisiert (d.h. es werden MAC-Adressen und IP-Adressen aus den Log-Dateien entfernt) und dann an den Linux-Hardware-Guide übertragen. Dort werden die Daten automatisch analysiert und untersucht, ob die in den Daten identifizierten Hardware-Komponenten bereits in der Datenbank existieren. Über eine Web-Seite können die erkannten und nicht erkannten Hardware-Komponenten sowohl bewertet und kommentiert werden als auch Konfigurationstipps hinterlassen werden.
 
 ![Hochgeladener Hardware-Scans](http://www.linux-hardware-guide.com/wp-uploads/2016/07/LHG-Hardware-Scan-de.png)
 
-Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem einem registierten Mitglied des Linux-Hardware-Guide gesichtet, z.T. noch leicht angepasst und freigegeben.
+Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem registrierten Mitglied des Linux-Hardware-Guide gesichtet, z.T. noch leicht angepasst und freigegeben.
+
+Wer die Daten nicht automatisiert hochladen möchte, kann die Informationen auch anonym <a href="http://www.linux-hardware-guide.de/hardware-eintragen">händisch eintragen</a>.
+
+Händisch eintragen
 
 ### Hardware einmalig eintragen
-Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von GitHub herunterladen, z.B. mittels des Konsolen-Programms wget 
+Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von GitHub herunterladen. Mittels des Konsolen-Programms wget geht dies z.B. durch
 
 `wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware`
 
-und es dann die Hardware-Daten sammeln und übertragen zu lassen:
+Das Skript kann dann und es dann die Hardware-Daten sammeln und übertragen mittels:
 
 `perl scan_hardware`
 
-Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können und die Hardware kommentiert und deren Linux-Kompatibilität berwertet werden kann.
+Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können, die Hardware kommentiert und deren Linux-Kompatibilität bewertet werden kann.
 
 Das Skript selber hat als einzige Abhängigkeit die libwww-perl Bibliothek, die, falls nicht unter Ubuntu installiert, mittels 
 
@@ -43,7 +45,7 @@ Das Skript selber hat als einzige Abhängigkeit die libwww-perl Bibliothek, die,
 nachinstalliert werden kann.
 
 ### Kontinuierliches Eintragen 
-Unter Ubuntu und anderen Debian-basierten Distributionen kann die Scan-Software auch mittels eines Software-Pakets als Hintergrund-Service installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das System angeschlossen werden. Dieses Paket wird unter Launchpad bereitgestellt: https://launchpad.net/linux-hardware-guide
+Unter Ubuntu und anderen Debian-basierten Distributionen kann die oben erwähnte Scan-Software auch mittels eines Software-Pakets als Hintergrund-Dienst installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das Linux-System angeschlossen werden. Dieses Software-Paket wird unter Launchpad bereitgestellt: https://launchpad.net/linux-hardware-guide
 
 Um die Software mittels Paketmanager installieren zu können, muss das zugehörige Repository dem Ubuntu-System hinzugefügt werden (wie immer gilt: Zusätzliche Fremdquellen können das System gefährden)
 
@@ -55,13 +57,12 @@ Um die Software mittels Paketmanager installieren zu können, muss das zugehöri
 
 `sudo apt-get install linux-hardware-guide`
 
-Der erste Hardware-Scan wird dann automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, welches in der Dash auffindbar ist. Dort kann dann auch die Linux-Kompatibilität der Komponenten bewerten und kommentiert werden.
+Der erste Hardware-Scan wird daraufhin automatisch ausgeführt. Die Scan-Ergebnisse können mittels des Programms “LHG Connector” angeschaut werden, welches in der Dash auffindbar ist. Dort kann dann auch die Linux-Kompatibilität der Komponenten bewerten und kommentiert werden.
 
 ### Hardware-Profile erstellen
-Beim Linux-Hardware-Guide sollen Linux-Nutzer Hilfe von anderen Besitzern der identischen Hardware finden können. Somit kann unter Umständen eine viel einfachere Konfigurationshilfe bereitgestellt werden. Zu diesem Zweck kann jeder Nutzer ein Hardware-Profil erstellen, in dem er alle Komponenten registriert, die er selbst besitzt und/oder zu denen er Hilfe geben möchte oder einfach nur die Diskussionen der anderen Nutzer mitverfolgen möchte.
+Beim Linux-Hardware-Guide sollen Linux-Nutzer Hilfe von anderen Nutzern der identischen Hardware finden können. Somit kann unter Umständen eine viel effektivere Konfigurationshilfe erreicht werden. Zu diesem Zweck kann jeder Nutzer ein Hardware-Profil erstellen, in dem er alle Komponenten registriert, die er selbst besitzt, zu denen er Hilfe geben möchte oder bei denen er die Diskussionen der anderen Nutzer mitverfolgen möchte.
 
-Die eingetragenen Hardware-Komponenten lassen sich daraufhin über den Menü-Eintrag "
-Mein Hardware-Profil" jederzeit bearbeiten.
+Die eingetragenen Hardware-Komponenten lassen sich daraufhin über den Menü-Eintrag "Mein Hardware-Profil" jederzeit bearbeiten. Neue Komponenten lassen sich dem Profil jederzeit über die Übersichtsseite der Scan-Ergebnisse oder über die jeweilige Seite der Hardware-Komponenten hinzufügen. 
 
 ![Bearbeitung des Hardware-Profils](http://www.linux-hardware-guide.de/wp-uploads/2016/07/LHG-Hardware-Profile.png)
 
