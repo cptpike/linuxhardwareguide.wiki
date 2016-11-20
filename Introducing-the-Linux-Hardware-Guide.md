@@ -29,7 +29,7 @@ This automation is achieved by a dedicated <a href="https://github.com/paralib5/
 
 Before uploading these data they are made anonymous, i.e. MAC addresses and IP addresses and other sensitive data is removed from the log file, and afterwards uploaded to the Linux-Hardware-Guide. There, this data is automatically analyzed and identified hardware components are compared with existing entries of the database. A web page which is created for each upload allows to rate the hardware and to comment on its compatibility. There, you can also leave tips for other users what configurations steps might be needed to make the hardware work under Linux.
 
-<a href="//media-cdn.ubuntu-de.org/portal/files/Example-LHG-Hardware-Scan-de.png" rel="nofollow" class="external"><img src="//media-cdn.ubuntu-de.org/portal/thumbnails/Example-LHG-Hardware-Scan-de280x.png" alt="Example-LHG-Hardware-Scan-de.png"/></a>
+<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/07/LHG-Hardware-Scan.png" alt="Example-LHG-Hardware-Scan-de.png"/>
 Example of an analyzed hardware scan upload
 
 Beispiel eines analysierten Hardware-Scans</td></tr></table><p>Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem registrierten Mitglied des Linux-Hardware-Guide gesichtet, Beschreibungen z.T. noch leicht angepasst und freigegeben.</p><p>Wer die Daten nicht automatisiert hochladen möchte, kann die Informationen auch anonym <a href="http://www.linux-hardware-guide.de/hardware-eintragen" rel="nofollow" class="external">händisch eintragen</a>.</p><div class="section_3"><h4 id="Hardware-einmalig-eintragen">Hardware einmalig eintragen<a href="#Hardware-einmalig-eintragen" class="headerlink">¶</a></h4><p>
