@@ -29,26 +29,28 @@ This automation is achieved by a dedicated <a href="https://github.com/paralib5/
 
 Before uploading these data they are made anonymous, i.e. MAC addresses and IP addresses and other sensitive data is removed from the log file, and afterwards uploaded to the Linux-Hardware-Guide. There, this data is automatically analyzed and identified hardware components are compared with existing entries of the database. A web page which is created for each upload allows to rate the hardware and to comment on its compatibility. There, you can also leave tips for other users what configurations steps might be needed to make the hardware work under Linux.
 
-<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/07/LHG-Hardware-Scan.png" alt="Example-LHG-Hardware-Scan-de.png"/>
-Example of an analyzed hardware scan upload
+<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/07/LHG-Hardware-Scan.png" alt="Example of an uploaded hardware scan"/>
+Example of an uploaded hardware scan
 
-Beispiel eines analysierten Hardware-Scans</td></tr></table><p>Die noch nicht in der Hardware-Datenbank eingetragenen Komponenten werden anschließend von einem registrierten Mitglied des Linux-Hardware-Guide gesichtet, Beschreibungen z.T. noch leicht angepasst und freigegeben.</p><p>Wer die Daten nicht automatisiert hochladen möchte, kann die Informationen auch anonym <a href="http://www.linux-hardware-guide.de/hardware-eintragen" rel="nofollow" class="external">händisch eintragen</a>.</p><div class="section_3"><h4 id="Hardware-einmalig-eintragen">Hardware einmalig eintragen<a href="#Hardware-einmalig-eintragen" class="headerlink">¶</a></h4><p>
-Wer seine Hardware einmalig in die Datenbank eintragen möchte, kann das Skript von <a href="https://github.com/paralib5/lhg_scanner" class="interwiki interwiki-github">GitHub</a> herunterladen. Mittels des Konsolen-Programms <a href="https://wiki.ubuntuusers.de/wget/" class="internal">wget</a> geht dies z.B. durch:
-</p><div class="code"><table class="notranslate syntaxtable"><tr><td class="linenos"><div class="linenodiv"><pre>1</pre></div></td><td class="code"><div class="notranslate syntax"><pre><span></span>wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware
-</pre></div>
-</td></tr></table></div><p>Das Skript kann dann die Hardware-Daten sammeln und übertragen mittels:
-</p><div class="code"><table class="notranslate syntaxtable"><tr><td class="linenos"><div class="linenodiv"><pre>1</pre></div></td><td class="code"><div class="notranslate syntax"><pre><span></span><span class="n">perl</span> <span class="n">scan_hardware</span>
-</pre></div>
-</td></tr></table></div><p>Am Ende des Scans wird eine URL generiert, unter der die Scan-Ergebnisse eingesehen werden können, die Hardware kommentiert und deren Linux-Kompatibilität bewertet werden kann.</p><p>Das Skript hat als einzige Abhängigkeit die Bibliothek libwww-perl, die, falls nicht unter Ubuntu bereits installiert, wie folgt nachinstalliert werden kann:
-</p><div class="code"><table class="notranslate syntaxtable"><tr><td class="linenos"><div class="linenodiv"><pre>1</pre></div></td><td class="code"><div class="notranslate syntax"><pre><span></span>sudo apt-get install libwww-perl
-</pre></div>
-</td></tr></table></div></div><div class="section_3"><h4 id="Kontinuierliches-eintragen">Kontinuierliches eintragen<a href="#Kontinuierliches-eintragen" class="headerlink">¶</a></h4><p>
-Unter Ubuntu und anderen Debian-basierten Distributionen kann die oben erwähnte Scan-Software auch mittels eines Software-Pakets als Hintergrund-Dienst installiert werden, der automatisch den Linux-Hardware-Guide informiert, wenn neue Hardware-Komponenten an das Linux-System angeschlossen werden.</p><p>Um die Software über den Paketmanager installieren zu können, muss das zugehörige Repository dem Ubuntu-System hinzugefügt werden,
-</p><p>Adresszeile zum <a href="https://wiki.ubuntuusers.de/Paketquellen_freischalten/PPA/#PPA-hinzufuegen" class="internal">Hinzufügen</a> des PPAs:
-</p><ul><li><p><strong>ppa:linux-hardware-guide/ppa</strong> </p></li></ul><div class="box warning"><h3 class="box warning">Hinweis!</h3><div class="contents"><p>
-Zusätzliche <a href="https://wiki.ubuntuusers.de/Fremdquellen/" class="internal">Fremdquellen</a> können das System gefährden. 
-</p><hr /><p>Ein PPA unterstützt nicht zwangsläufig alle Ubuntu-Versionen. Weitere Informationen sind der <img src="//media-cdn.ubuntu-de.org/wiki/attachments/17/43/ppa.png" alt="Wiki/Vorlagen/PPA/ppa.png" class="image-default" /> <a href="https://launchpad.net/~linux-hardware-guide/+archive/ppa" rel="nofollow" class="external">PPA-Beschreibung</a> des Eigentümers/Teams <a href="https://launchpad.net/~linux-hardware-guide" class="interwiki interwiki-lpuser">linux-hardware-guide</a> zu entnehmen.
-</p></div></div><p>
+Hardware components which are new to the database are reviewed by one of the members of the Linux-Hardware-Guide. The corresponding hardware description is modified, if needed, and published afterwards.
+
+## Enter your hardware data with one scan
+Who wants to enter his hardware components to the database can download the script from <a href="https://github.com/paralib5/lhg_scanner">GitHub</a>, e.g., under console with the console program wget:
+`wget https://raw.githubusercontent.com/paralib5/lhg_scanner/master/scan_hardware`
+This scripts collects all data and transfers it to the Linux-Hardware-Guide by
+`perl scan_hardware`
+At the end of the scan a URL is shown where the scan results can be viewed, hardware compatibility can be rated and comments can be left.
+
+The script uses the library libwww-perl which. This library can be installed under Debian and Debian based distributions like Ubuntu by
+`sudo apt-get install libwww-perl`
+
+## Enter your hardware data with regular scans
+Under Ubuntu and other Debian based distribution the scan software can also be installed as a background service, which automatically informs the Linux-Hardware-Guide if a new hardware component is connected. Under Ubuntu, this version of the scan software can be installed via the package manager by adding the corresponding repository to the Ubuntu system:
+`
+sudo add-apt-repository ppa:linux-hardware-guide/ppa
+sudo apt-get update 
+`
+
 Damit Pakete aus dem PPA genutzt werden können, müssen die Paketquellen <a href="https://wiki.ubuntuusers.de/Paketquellen_freischalten/" class="internal">neu eingelesen</a> werden.</p><p>Die Installation des Pakets erfolgt daraufhin mittels:
 </p><div class="code"><table class="notranslate syntaxtable"><tr><td class="linenos"><div class="linenodiv"><pre>1</pre></div></td><td class="code"><div class="notranslate syntax"><pre><span></span>sudo apt-get install linux-hardware-guide
 </pre></div>
