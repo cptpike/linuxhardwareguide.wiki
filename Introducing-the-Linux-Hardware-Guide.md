@@ -1,4 +1,4 @@
-_The  <a href="http://www.linux-hardware-guide.de" rel="nofollow" class="external">Linux-Hardware-Guide</a> evolved in 2012 from the hardware articles of the no longer existing online magazine &quot;LinuxNetMag&quot;. The aim of the Linux-Hardware-Guide is to provide a knowledge base and hardware compatibility list to Linux users and Linux starters in a convenient way._
+_The aim of the  <a href="http://www.linux-hardware-guide.com">Linux-Hardware-Guide</a> is to provide a knowledge base and hardware compatibility list to Linux users and Linux starters in a convenient way. It is developed as self-financing Open Source project and evolved in 2012 from the hardware articles of the no longer existing online magazine &quot;LinuxNetMag&quot;._
 
 For the knowledge base all types of hardware are tested for their Linux compatibility and get rated. For all investigated hardware components a test report is created and, if necessary, additional Linux configuration help is provided. Furthermore, Linux users can enter their hardware and transmit hardware details and test results to the knowledge base with a dedicated scan software. This allows creating a broad data basis and semi-automatic filling of the knowledge. The Linux-Hardware-Guide is not limited to a single Linux distribution but instead tries to support all distributions (currently, it supports 27 different Linux distributions) in order to support as many Linux users as possible. Additionally, the Linux-Hardware-Guide facilitates the knowledge transfer between Linux users who have exactly the same hardware under operation, because problem finding and solving often is much easier if someone with exactly the same hardware is available. 
 
@@ -30,7 +30,7 @@ This automation is achieved by a dedicated <a href="https://github.com/paralib5/
 Before uploading these data they are made anonymous, i.e. MAC addresses and IP addresses and other sensitive data is removed from the log file, and afterwards uploaded to the Linux-Hardware-Guide. There, this data is automatically analyzed and identified hardware components are compared with existing entries of the database. A web page which is created for each upload allows to rate the hardware and to comment on its compatibility. There, you can also leave tips for other users what configurations steps might be needed to make the hardware work under Linux.
 
 <img src="http://www.linux-hardware-guide.com/wp-uploads/2016/07/LHG-Hardware-Scan.png" alt="Example of an uploaded hardware scan"/>
-<center>Example of an uploaded hardware scan</center>
+<i>Figure: Example of an uploaded hardware scan</i>
 
 Hardware components which are new to the database are reviewed by one of the members of the Linux-Hardware-Guide. The corresponding hardware description is modified, if needed, and published afterwards.
 
@@ -98,3 +98,12 @@ Additionally, the Linux-Hardware-Guide has a donation program which distributes 
 
 <img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Distribution-Donations.jpeg" alt="Distribution of donations"/>
 <i>Figure: Distribution of donations to other Linux- & FOSS projects</i>
+
+## Links
+Linux-Hardware-Guide international page: <a href="http://www.linux-hardware-guide.com">www.linux-hardware-guide.com</a>
+Linux-Hardware-Guide German page: <a href="http://www.linux-hardware-guide.de">www.linux-hardware-guide.de</a>
+Linux-Hardware-Guide German page: <a href="http://www.linux-hardware-guide.de">www.linux-hardware-guide.de</a>
+<a href="https://github.com/cptpike/linuxhardwareguide">GitHub</a>
+<a href="https://github.com/cptpike/linuxhardwareguide/issues">Issue Tracker</a>
+<a href="https://github.com/paralib5/lhg_scanner">Open Source script</a>
+<a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">mailing list</a>
