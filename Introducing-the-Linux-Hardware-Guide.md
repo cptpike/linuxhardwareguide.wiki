@@ -97,13 +97,13 @@ The financing of the Linux-Hardware-Guide mainly bases on collaborations with ha
 Additionally, the Linux-Hardware-Guide has a donation program which distributes its profit (i.e. after the server rent has been paid) to other Linux- &amp; FOSS projects. All users of the Linux-Hardware-Guide can decide to whom the donation should go and therefore each user automatically becomes a sponsor of a project that he likes to support. Depending on how active a user contributes to the Linux-Hardware-Guide he collects Karma points. The more Karma points he has the more influence the user has on how the donations are split between the Linux- & FOSS projects. Additionally, every hardware scan automatically results in a donation to the Linux distribution from which this hardware data was uploaded (if the Linux distribution accepts donations). 
 
 <img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Distribution-Donations.jpeg" alt="Distribution of donations"/>
-<i>Figure: Distribution of donations to other Linux- & FOSS projects</i>
+<i>Figure: Distribution of donations to other Linux- & FOSS projects (see <a href="http://www.linux-hardware-guide.com/donations">up-to-date distribution</a>)</i>
 
 ## Links
-Linux-Hardware-Guide international page: <a href="http://www.linux-hardware-guide.com">www.linux-hardware-guide.com</a>
-Linux-Hardware-Guide German page: <a href="http://www.linux-hardware-guide.de">www.linux-hardware-guide.de</a>
-Linux-Hardware-Guide German page: <a href="http://www.linux-hardware-guide.de">www.linux-hardware-guide.de</a>
-<a href="https://github.com/cptpike/linuxhardwareguide">GitHub</a>
-<a href="https://github.com/cptpike/linuxhardwareguide/issues">Issue Tracker</a>
-<a href="https://github.com/paralib5/lhg_scanner">Open Source script</a>
-<a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">mailing list</a>
+<ul>
+<li>Linux-Hardware-Guide international page: <a href="http://www.linux-hardware-guide.com">www.linux-hardware-guide.com</a>
+<li>Linux-Hardware-Guide German page: <a href="http://www.linux-hardware-guide.de">www.linux-hardware-guide.de</a>
+<li>GitHub page of LHG web service: <a href="https://github.com/cptpike/linuxhardwareguide">https://github.com/cptpike/linuxhardwareguide</a>
+<li>Issue tracker: <a href="https://github.com/cptpike/linuxhardwareguide/issues">https://github.com/cptpike/linuxhardwareguide/issues</a>
+<li>Hardware Scan Script GitHub page: <a href="https://github.com/paralib5/lhg_scanner">https://github.com/paralib5/lhg_scanner</a>
+<li>Mailing list: <a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist</a>
