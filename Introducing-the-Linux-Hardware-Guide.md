@@ -68,10 +68,9 @@ The first hardware scan is executed immediately. The scan results can be viewed 
 
 <img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Hardware-Profile.png" alt="LHG hardware profile" /> 
 
-<p>
 The Linux-Hardware-Guide tries to connect Linux users of same hardware because it is much more promising to successfully help each other if people provide support while they use the same hardware and possibly the same Linux distribution. Therefore, users can create a hardware profile which lists all the components that they use or to which they would like to provide configuration support to other Linux users. Registered users can manage all these components under the menu entry &quot;My Hardware Profile&quot;. New components can simply be added to this profile from the overview page that is provided after a hardware scan or via each hardware article of the Linux-Hardware-Guide.  
 
-##Open Source: Participation and software development
+## Open Source - Participation and software development
 Without going into too many details of the used infrastructure (basically, we use Ubuntu, Apache, NGINX, MySQL for our services) at least some info of the used software:
  
 The content management system which provides the front-end to the users of the Linux-Hardware-Guide bases on Wordpress. The visualization of the collected data for each hardware component and the communication between the users base on own or adapted Wordpress plugins. The software of the Linux-Hardware-Guide is published at <a href="https://github.com/cptpike/linuxhardwareguide">GitHub</a> under an Open Source licence and is under constant development. Everyone is invited to participate and to modify the code, which mainly bases on PHP. Thanks to the well documented plugin interface of Wordpress the Linux-Hardware-Guide is quite flexible and new features can quickly be added by enhancing the existing plugins or by adding a completely new plugin to the CMS. 
@@ -88,7 +87,7 @@ However, even if you are not a programmer there are also other ways to support t
 
 If you would like to contribute to the Linux-Hardware-Guide you probably will need some guidance at the beginning. For this, we created a <a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">mailing list</a> where ideas can be exchanged and the other members of the team can help you how to start. If you have a GitHub account you can also report bugs in our <a href="https://github.com/cptpike/linuxhardwareguide/issues">Issue Tracker</a>.
 
-##Financing of the project
+## Financing of the project
 From the beginning of the project there was the idea that this hardware database should finance itself. Too many hardware databases have been created in the past and vanished again, because administration and development of such a service needs many resources, financially and in terms of staffing. Even the Linux Hardware Compatibility Lists that were initiated by companies like RedHat, SuSE, or Ubuntu were discontinued in the meantime because it is such a huge task. 
 
 Due to the self-financing of the project we want to ensure that the Linux-Hardware-Guide can run on a long-term (i.e. that all server costs are covered) but also urgent services can be bought (e.g., services of translation bureaus can be purchased), if no community supporters are found. Furthermore, we had to learn that many hardware manufacturers are not really interested in the Linux marked and are not willing to provide test hardware without fees.
