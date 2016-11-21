@@ -66,7 +66,7 @@ The first hardware scan is executed immediately. The scan results can be viewed 
 
 ## Your hardware profile
 
-<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Hardware-Profile.png" alt="LHG hardware profile" /> 
+<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Hardware-Profile.png" alt="LHG hardware profile" /><i>Figure: Typical LHG hardware profile</i> 
 
 The Linux-Hardware-Guide tries to connect Linux users of same hardware because it is much more promising to successfully help each other if people provide support while they use the same hardware and possibly the same Linux distribution. Therefore, users can create a hardware profile which lists all the components that they use or to which they would like to provide configuration support to other Linux users. Registered users can manage all these components under the menu entry &quot;My Hardware Profile&quot;. New components can simply be added to this profile from the overview page that is provided after a hardware scan or via each hardware article of the Linux-Hardware-Guide.  
 
@@ -97,4 +97,4 @@ The financing of the Linux-Hardware-Guide mainly bases on collaborations with ha
 Additionally, the Linux-Hardware-Guide has a donation program which distributes its profit (i.e. after the server rent has been paid) to other Linux- &amp; FOSS projects. All users of the Linux-Hardware-Guide can decide to whom the donation should go and therefore each user automatically becomes a sponsor of a project that he likes to support. Depending on how active a user contributes to the Linux-Hardware-Guide he collects Karma points. The more Karma points he has the more influence the user has on how the donations are split between the Linux- & FOSS projects. Additionally, every hardware scan automatically results in a donation to the Linux distribution from which this hardware data was uploaded (if the Linux distribution accepts donations). 
 
 <img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Distribution-Donations.jpeg" alt="Distribution of donations"/>
-<center>Distribution of donations</center>
+<i>Figure: Distribution of donations to other Linux- & FOSS projects</i>
