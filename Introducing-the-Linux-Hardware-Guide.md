@@ -63,8 +63,7 @@ The first hardware scan is executed immediately. The scan results can be viewed 
 ## Your hardware profile
 The Linux-Hardware-Guide tries to connect Linux users of same hardware because it is much more promising to successfully help each other while using exactly the same hardware and possibly the same Linux distribution. Therefore, users can create a hardware profile which lists all the components that they use or for which they would like to provide configuration support to other Linux users. Registered users can manage all these components under the menu entry &quot;My Hardware Profile&quot;. New components can simply be added to this profile from the overview page that is provided after a hardware scan or via each hardware article of the Linux-Hardware-Guide.  
 
-<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Scan-Results.png" alt="LHG hardware profile" /><i>Figure: Typical LHG hardware profile</i> 
-
+<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Scan-Results.png" alt="Typical LHG hardware profile"><i>Figure: Typical LHG hardware profile</i> 
 
 ## Open Source - Participation and software development
 Without going into too many details of the used infrastructure (basically, we use Ubuntu, Apache, NGINX, MySQL for our services) at least some info regarding the used software:
@@ -103,5 +102,5 @@ Additionally, the Linux-Hardware-Guide has a donation program which distributes 
 <li>Issue tracker: <a href="https://github.com/cptpike/linuxhardwareguide/issues">https://github.com/cptpike/linuxhardwareguide/issues</a>
 <li>Hardware Scan Script GitHub page: <a href="https://github.com/paralib5/lhg_scanner">https://github.com/paralib5/lhg_scanner</a>
 <li>Mailing list: <a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist</a>
-
-_This text is available under Creative Commons License and can be found at <a href="https://github.com/cptpike/linuxhardwareguide/wiki/Introducing-the-Linux-Hardware-Guide">https://github.com/cptpike/linuxhardwareguide/wiki/Introducing-the-Linux-Hardware-Guide</a>._
+</ul>
+_This text and its figures were created under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons License</a> and can be found at <a href="https://github.com/cptpike/linuxhardwareguide/wiki/Introducing-the-Linux-Hardware-Guide">https://github.com/cptpike/linuxhardwareguide/wiki/Introducing-the-Linux-Hardware-Guide</a>._
