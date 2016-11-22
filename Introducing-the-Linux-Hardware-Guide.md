@@ -66,7 +66,7 @@ The first hardware scan is executed immediately. The scan results can be viewed 
 
 ## Your hardware profile
 
-<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Hardware-Profile.png" alt="LHG hardware profile" /><i>Figure: Typical LHG hardware profile</i> 
+<img src="http://www.linux-hardware-guide.com/wp-uploads/2016/11/LHG-Scan-Results.png" alt="LHG hardware profile" /><i>Figure: Typical LHG hardware profile</i> 
 
 The Linux-Hardware-Guide tries to connect Linux users of same hardware because it is much more promising to successfully help each other if people provide support while they use the same hardware and possibly the same Linux distribution. Therefore, users can create a hardware profile which lists all the components that they use or to which they would like to provide configuration support to other Linux users. Registered users can manage all these components under the menu entry &quot;My Hardware Profile&quot;. New components can simply be added to this profile from the overview page that is provided after a hardware scan or via each hardware article of the Linux-Hardware-Guide.  
 
