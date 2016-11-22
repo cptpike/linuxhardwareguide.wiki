@@ -103,4 +103,7 @@ Additionally, the Linux-Hardware-Guide has a donation program which distributes 
 <li>Hardware Scan Script GitHub page: <a href="https://github.com/paralib5/lhg_scanner">https://github.com/paralib5/lhg_scanner</a>
 <li>Mailing list: <a href="https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist">https://lists.sourceforge.net/lists/listinfo/linuxhardwareguide-mailinglist</a>
 </ul>
+
+
+***
 _This text and its figures were created under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons License</a> and can be found at <a href="https://github.com/cptpike/linuxhardwareguide/wiki/Introducing-the-Linux-Hardware-Guide">https://github.com/cptpike/linuxhardwareguide/wiki/Introducing-the-Linux-Hardware-Guide</a>._
