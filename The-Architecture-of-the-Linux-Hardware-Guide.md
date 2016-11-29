@@ -1,4 +1,3 @@
-The server architecture is the following
 
                                                             ---------------------
                                                             |     Pricechart    |
