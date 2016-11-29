@@ -19,7 +19,7 @@ The server architecture is the following
                     v                 |                 v                                     v
     www.linux-hardware-guide.de       |      www.linux-hardware-guide.com           library.linux-hardware-guide.com
          -------------------          |          ---------------------                   ------------------
-         |   Wordpress     |          |          |   Wordpress       |                   |  HW Scans       |
+         |   Wordpress     |          |          |   Wordpress       |                   |  HWScans        |
          |   192.168.56.12 |          |          |   192.168.56.13   |                   |  192.168.56.15  |
          |   WP SQL DB     |          |          |   WP SQL DB       |                   |  upload server  |
          -------------------          |          ---------------------                   ------------------- 
@@ -35,3 +35,6 @@ The server architecture is the following
                             ---------------------
                             
 
+## Reverse Proxy
+Forwards all request from the Internet to on of the main server (.com, .de, PriceDB, HWScans).
+Traffic is partially cached
