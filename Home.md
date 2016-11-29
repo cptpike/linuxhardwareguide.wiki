@@ -1,5 +1,7 @@
 Welcome to the Linux-Hardware-Guide (LHG) wiki!
 
+* First Steps 
+* [Erste Schritte](Erste-Schritte) (Besonderheiten als Autor für Artikel in deutsch)
 * Understand the LHG architecture
 * Understand the LHG Code
 * [General Information](General-Information)
