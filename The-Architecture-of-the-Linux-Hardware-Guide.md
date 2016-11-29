@@ -6,6 +6,7 @@ The server architecture is the following
                                   Internet <--------------->|                   |          
                                       |                     ---------------------
                                       |
+                                 (CloudFlare)
                                       |
                               -----------------
                               | Reverse Proxy |
@@ -38,3 +39,12 @@ The server architecture is the following
 ## Reverse Proxy
 Forwards all request from the Internet to on of the main server (.com, .de, PriceDB, HWScans).
 Traffic is partially cached
+
+## Frontend Server
+The two Wordpress server function as frontends to the German linux-hardware-guide.de and the international linux-hardware-guide.de server. Both servers use their own (independent) standard Wordpress SQL databases.
+
+# HWScan Server
+This server is used to gather and analyze all scan data. Scan results are fed-in by the lhg_scan script. Uploads are automatically analyzed and scan results are forwareded to the PriceDB server.
+
+# PriceDB Server
+ 
