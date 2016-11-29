@@ -1,0 +1,1 @@
+Erste Schritte, wenn man beim Linux-Hardware-Guide mithelfen möchte.
