@@ -53,5 +53,7 @@ It stores
 * so-called "transverse" informations whenever data is useful for both WP servers (e.g. user stats).  
 * Scan results: Analysis results from the hardware scans submitted to the HWScan server
 
+Overview of the [PriceDB tables](../PriceDB-database-structure)
+
 ## Pricechart Server
 The generation of up-to-date price charts is very CPU demanding due to the high amount of data to be processed. Therefore, the chart generation process was outsourced to an external server. Data is transferred to this external server on a regular basis and charts are generated continuously. Updated charts are transferred back to the frontend WP servers to be included in the web page. 
